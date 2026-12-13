@@ -66,8 +66,14 @@ $data = [
     ["nama" => "aziza", "nilai" => 99],
     ["nama" => "qila", "nilai" => 100],
     ["nama" => "ais", "nilai" => 99],
-]
+];
 
+$total = 0;
+foreach ($data as $d) {
+    $total = $total + $d['nilai'];
+}
+
+$rata = $total / count($data);
 ?>
 
 <!DOCTYPE html>
@@ -96,5 +102,7 @@ $data = [
     <?php endforeach; ?>
 
     </table>
+
+    <p> Rata - rata : <?=  round($rata, 1) ?></p>
 </body>
 </html>
